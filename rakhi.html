@@ -1,0 +1,1556 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Happy Raksha Bandhan ❤️</title>
+
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <!-- jQuery -->
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+
+    <style>
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: "Poppins", sans-serif;
+            background: linear-gradient(135deg, #fff3f7, #ffe4ed, #fff7df);
+            color: #50182b;
+            overflow-x: hidden;
+        }
+
+
+        /* ================= NAVBAR ================= */
+
+        .navbar {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+
+            padding: 15px 7%;
+
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+
+            background: rgba(255,255,255,0.92);
+            backdrop-filter: blur(10px);
+
+            box-shadow: 0 4px 20px rgba(100,20,50,0.08);
+
+            z-index: 1000;
+        }
+
+        .logo {
+            font-size: 25px;
+            font-weight: 800;
+            color: #b41453;
+        }
+
+        .logo span {
+            color: #e91e63;
+        }
+
+        
+
+
+        /* ================= HERO ================= */
+
+        .hero {
+            min-height: 100vh;
+
+            padding: 120px 7% 70px;
+
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+
+            gap: 40px;
+
+            position: relative;
+        }
+
+        .hero-content {
+            max-width: 580px;
+            z-index: 5;
+        }
+
+        .tag {
+            color: #d51c5c;
+
+            font-weight: 700;
+
+            letter-spacing: 2px;
+
+            font-size: 13px;
+
+            margin-bottom: 15px;
+        }
+
+        .hero h1 {
+            font-size: clamp(50px,7vw,85px);
+            line-height: 1.05;
+
+            color: #4d1727;
+        }
+
+        .hero h1 span {
+            display: block;
+            color: #d41459;
+        }
+
+        .hero-description {
+            font-size: 18px;
+
+            line-height: 1.8;
+
+            margin: 22px 0;
+
+            color: #704252;
+        }
+
+        .funny-intro {
+            display: inline-block;
+
+            padding: 13px 20px;
+
+            border-radius: 20px;
+
+            background: white;
+
+            border: 2px dashed #f2a5bd;
+
+            color: #9c2450;
+
+            font-weight: 600;
+
+            animation: shake 3s infinite;
+        }
+
+        @keyframes shake {
+
+            0%,90%,100% {
+                transform: rotate(0);
+            }
+
+            92% {
+                transform: rotate(-2deg);
+            }
+
+            94% {
+                transform: rotate(2deg);
+            }
+
+            96% {
+                transform: rotate(-2deg);
+            }
+
+            98% {
+                transform: rotate(2deg);
+            }
+        }
+
+
+        /* ================= BUTTON ================= */
+
+        .main-btn {
+            border: none;
+
+            padding: 15px 28px;
+
+            border-radius: 35px;
+
+            background: linear-gradient(135deg,#e91e63,#ad1457);
+
+            color: white;
+
+            font-size: 16px;
+
+            font-family: inherit;
+
+            font-weight: 700;
+
+            cursor: pointer;
+
+            box-shadow: 0 10px 25px rgba(233,30,99,0.3);
+
+            transition: 0.3s;
+        }
+
+        .main-btn:hover {
+            transform: translateY(-4px) scale(1.02);
+        }
+
+
+        /* ================= ANIMATION AREA ================= */
+
+        .animation-area {
+            width: 520px;
+            height: 450px;
+
+            position: relative;
+
+            flex-shrink: 0;
+
+            background: linear-gradient(145deg,#fff,#fff0f5);
+
+            border-radius: 45% 45% 25px 25px;
+
+            box-shadow: 0 25px 60px rgba(120,20,60,0.15);
+
+            border: 3px solid #f5c1d1;
+
+            overflow: hidden;
+        }
+
+
+        /* Decorative circles */
+
+        .circle {
+            position: absolute;
+            border-radius: 50%;
+            opacity: 0.4;
+        }
+
+        .circle1 {
+            width: 180px;
+            height: 180px;
+
+            background: #ffd6e4;
+
+            top: -70px;
+            right: -40px;
+        }
+
+        .circle2 {
+            width: 130px;
+            height: 130px;
+
+            background: #ffe7a8;
+
+            bottom: -50px;
+            left: -30px;
+        }
+
+
+        /* ================= FLOOR ================= */
+
+        .floor {
+            position: absolute;
+
+            bottom: 0;
+            left: 0;
+
+            width: 100%;
+            height: 75px;
+
+            background: linear-gradient(#ffd6a5,#f6b77c);
+        }
+
+
+        /* ================= SISTER ================= */
+
+        .sister {
+            position: absolute;
+
+            left: 55px;
+            bottom: 55px;
+
+            width: 180px;
+            height: 300px;
+
+            z-index: 5;
+
+            animation: bounce 3s infinite;
+        }
+
+        @keyframes bounce {
+
+            0%,100% {
+                transform: translateY(0);
+            }
+
+            50% {
+                transform: translateY(-6px);
+            }
+        }
+
+        .sister-head {
+            position: absolute;
+
+            top: 0;
+            left: 45px;
+
+            width: 95px;
+            height: 105px;
+
+            background: #f2b28e;
+
+            border-radius: 50% 50% 45% 45%;
+
+            border: 3px solid #572536;
+
+            z-index: 4;
+        }
+
+        .sister-head::before {
+            content: "";
+
+            position: absolute;
+
+            width: 110px;
+            height: 90px;
+
+            left: -10px;
+            top: -12px;
+
+            background: #24161b;
+
+            border-radius: 55% 55% 35% 35%;
+
+            z-index: -1;
+        }
+
+        .sister-head::after {
+            content: "•  •";
+
+            position: absolute;
+
+            left: 28px;
+            top: 43px;
+
+            color: #3c1720;
+
+            font-size: 17px;
+
+            letter-spacing: 20px;
+        }
+
+        .sister-body {
+            position: absolute;
+
+            top: 100px;
+            left: 15px;
+
+            width: 150px;
+            height: 190px;
+
+            background: linear-gradient(135deg,#f4517d,#c2185b);
+
+            border-radius: 70px 70px 20px 20px;
+        }
+
+        .dupatta {
+            position: absolute;
+
+            top: 105px;
+            right: -20px;
+
+            width: 75px;
+            height: 190px;
+
+            background: #ffb6c9;
+
+            border-radius: 30px;
+
+            transform: rotate(-10deg);
+
+            opacity: .9;
+        }
+
+
+        /* ================= SISTER HAND ================= */
+
+        .sister-hand {
+            position: absolute;
+
+            width: 105px;
+            height: 18px;
+
+            background: #f2b28e;
+
+            border-radius: 20px;
+
+            top: 145px;
+            left: 105px;
+
+            transform-origin: left center;
+
+            z-index: 10;
+
+            animation: tieRakhi 4s infinite ease-in-out;
+        }
+
+        @keyframes tieRakhi {
+
+            0%,15% {
+                transform: rotate(-20deg) translateX(0);
+            }
+
+            30% {
+                transform: rotate(-5deg) translateX(35px);
+            }
+
+            45% {
+                transform: rotate(8deg) translateX(70px);
+            }
+
+            60% {
+                transform: rotate(-5deg) translateX(35px);
+            }
+
+            75%,100% {
+                transform: rotate(-20deg) translateX(0);
+            }
+        }
+
+        .rakhi-thread {
+            position: absolute;
+
+            right: -10px;
+            top: -8px;
+
+            width: 35px;
+            height: 35px;
+
+            border-radius: 50%;
+
+            background: radial-gradient(
+                circle,
+                #ffd54f 25%,
+                #e91e63 27%,
+                #e91e63 55%,
+                #ffca28 57%
+            );
+
+            box-shadow: 0 0 8px #ff9800;
+        }
+
+
+        /* ================= BHAI ================= */
+
+        .bhai {
+            position: absolute;
+
+            right: 55px;
+            bottom: 55px;
+
+            width: 180px;
+            height: 300px;
+
+            z-index: 4;
+
+            animation: bounce 3s infinite;
+        }
+
+        .bhai-head {
+            position: absolute;
+
+            top: 0;
+            left: 45px;
+
+            width: 95px;
+            height: 105px;
+
+            background: #c98b68;
+
+            border-radius: 50% 50% 45% 45%;
+
+            border: 3px solid #572536;
+
+            z-index: 3;
+        }
+
+        .bhai-head::before {
+            content: "";
+
+            position: absolute;
+
+            width: 105px;
+            height: 55px;
+
+            left: -8px;
+            top: -13px;
+
+            background: #24161b;
+
+            border-radius: 60% 60% 20% 20%;
+        }
+
+        .bhai-head::after {
+            content: "•  •";
+
+            position: absolute;
+
+            left: 28px;
+            top: 43px;
+
+            color: #3c1720;
+
+            font-size: 17px;
+
+            letter-spacing: 20px;
+        }
+
+        .bhai-body {
+            position: absolute;
+
+            top: 100px;
+            left: 15px;
+
+            width: 150px;
+            height: 190px;
+
+            background: linear-gradient(135deg,#ffb52e,#f57c00);
+
+            border-radius: 70px 70px 20px 20px;
+        }
+
+        .bhai-arm {
+            position: absolute;
+
+            width: 100px;
+            height: 18px;
+
+            background: #c98b68;
+
+            border-radius: 20px;
+
+            top: 150px;
+            left: -20px;
+
+            transform: rotate(8deg);
+
+            z-index: 8;
+        }
+
+        .wrist {
+            position: absolute;
+
+            width: 25px;
+            height: 25px;
+
+            background: radial-gradient(
+                circle,
+                #ffd54f 20%,
+                #e91e63 22%,
+                #e91e63 50%,
+                #ffd54f 52%
+            );
+
+            border-radius: 50%;
+
+            top: -4px;
+            right: -10px;
+
+            animation: glow 1.5s infinite;
+        }
+
+        @keyframes glow {
+
+            0%,100% {
+                box-shadow: 0 0 3px #ff9800;
+            }
+
+            50% {
+                box-shadow: 0 0 18px #ff9800;
+            }
+        }
+
+
+        /* ================= SPEECH ================= */
+
+        .speech {
+            position: absolute;
+
+            padding: 12px 16px;
+
+            border-radius: 20px;
+
+            background: white;
+
+            border: 2px solid #f3a9bd;
+
+            font-size: 12px;
+
+            font-weight: 600;
+
+            box-shadow: 0 8px 20px rgba(80,20,40,.1);
+
+            z-index: 20;
+
+            animation: speechFloat 3s infinite;
+        }
+
+        .speech-sister {
+            top: 30px;
+            left: 20px;
+        }
+
+        .speech-bhai {
+            top: 45px;
+            right: 15px;
+        }
+
+        @keyframes speechFloat {
+
+            0%,100% {
+                transform: translateY(0);
+            }
+
+            50% {
+                transform: translateY(-7px);
+            }
+        }
+
+
+        /* ================= FUNNY SECTION ================= */
+
+        .funny-section {
+            padding: 90px 7%;
+            background: white;
+        }
+
+        .section-heading {
+            text-align: center;
+            margin-bottom: 45px;
+        }
+
+        .section-heading small {
+            color: #e91e63;
+            font-weight: 700;
+            letter-spacing: 2px;
+        }
+
+        .section-heading h2 {
+            font-size: 38px;
+            margin-top: 8px;
+            color: #4d1727;
+        }
+
+        .funny-grid {
+            max-width: 1100px;
+            margin: auto;
+
+            display: grid;
+
+            grid-template-columns: repeat(3,1fr);
+
+            gap: 22px;
+        }
+
+        .funny-card {
+            padding: 30px;
+
+            border-radius: 25px;
+
+            background: linear-gradient(145deg,#fff5f8,#fff);
+
+            border: 2px solid #f6d0dc;
+
+            text-align: center;
+
+            transition: .3s;
+        }
+
+        .funny-card:hover {
+            transform: translateY(-10px) rotate(1deg);
+
+            box-shadow: 0 15px 35px rgba(120,20,60,.12);
+        }
+
+        .emoji {
+            font-size: 45px;
+            margin-bottom: 12px;
+        }
+
+        .funny-card h3 {
+            color: #c2185b;
+            margin-bottom: 10px;
+        }
+
+        .funny-card p {
+            color: #704252;
+            line-height: 1.7;
+        }
+
+
+        /* ================= WISH SECTION ================= */
+
+        .wish-section {
+            padding: 100px 20px;
+
+            text-align: center;
+
+            background: linear-gradient(
+                135deg,
+                #fff1f5,
+                #fff8e8
+            );
+        }
+
+        .wish-box {
+            max-width: 800px;
+
+            margin: auto;
+
+            padding: 50px 35px;
+
+            background: white;
+
+            border-radius: 30px;
+
+            border: 3px solid #f2b3c8;
+
+            box-shadow: 0 25px 70px rgba(100,20,50,.15);
+        }
+
+        .big-rakhi {
+            font-size: 80px;
+
+            animation: rakhiBeat 2s infinite;
+        }
+
+        @keyframes rakhiBeat {
+
+            0%,100% {
+                transform: scale(1);
+            }
+
+            50% {
+                transform: scale(1.15);
+            }
+        }
+
+        .wish-box h2 {
+            font-size: 40px;
+            color: #c2185b;
+
+            margin: 15px 0;
+        }
+
+        .wish-box p {
+            font-size: 18px;
+            line-height: 1.9;
+            color: #63313f;
+        }
+
+        .funny-message {
+            margin-top: 25px;
+
+            padding: 20px;
+
+            background: #fff3f7;
+
+            border-radius: 20px;
+
+            border: 2px dashed #efa6bd;
+
+            color: #a51e52;
+
+            font-weight: 600;
+        }
+
+
+        /* ================= FOOTER ================= */
+
+        footer {
+            padding: 45px 20px;
+
+            text-align: center;
+
+            background: #4b1528;
+
+            color: #ffe8ef;
+        }
+
+        .footer-logo {
+            font-size: 26px;
+            font-weight: 800;
+            margin-bottom: 10px;
+        }
+
+
+        /* ================= FLOATING HEARTS ================= */
+
+        .floating {
+            position: fixed;
+
+            bottom: -50px;
+
+            z-index: 1;
+
+            pointer-events: none;
+
+            font-size: 24px;
+
+            animation: floatingHeart 8s linear infinite;
+        }
+
+        .floating:nth-child(1) {
+            left: 5%;
+        }
+
+        .floating:nth-child(2) {
+            left: 20%;
+            animation-delay: 2s;
+        }
+
+        .floating:nth-child(3) {
+            left: 40%;
+            animation-delay: 4s;
+        }
+
+        .floating:nth-child(4) {
+            left: 60%;
+            animation-delay: 1s;
+        }
+
+        .floating:nth-child(5) {
+            left: 80%;
+            animation-delay: 3s;
+        }
+
+        @keyframes floatingHeart {
+
+            0% {
+                bottom: -50px;
+                transform: translateX(0) rotate(0);
+            }
+
+            50% {
+                transform: translateX(40px) rotate(180deg);
+            }
+
+            100% {
+                bottom: 110%;
+                transform: translateX(-30px) rotate(360deg);
+            }
+        }
+
+
+        /* ================= RESPONSIVE ================= */
+
+        @media(max-width:950px) {
+
+            .hero {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            .animation-area {
+                width: 500px;
+                max-width: 95vw;
+            }
+
+            .funny-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        @media(max-width:600px) {
+
+            .navbar {
+                padding: 13px 5%;
+            }
+
+            .logo {
+                font-size: 20px;
+            }
+
+            .music-button {
+                padding: 8px 12px;
+                font-size: 12px;
+            }
+
+            .hero {
+                padding-left: 20px;
+                padding-right: 20px;
+            }
+
+            .hero h1 {
+                font-size: 50px;
+            }
+
+            .animation-area {
+                height: 350px;
+            }
+
+            .sister {
+                transform: scale(.72);
+                transform-origin: bottom left;
+                left: 0;
+            }
+
+            .bhai {
+                transform: scale(.72);
+                transform-origin: bottom right;
+                right: 0;
+            }
+
+            .speech {
+                font-size: 9px;
+                padding: 8px;
+            }
+
+            .wish-box {
+                padding: 40px 20px;
+            }
+
+            .wish-box h2 {
+                font-size: 28px;
+            }
+
+            .wish-box p {
+                font-size: 16px;
+            }
+        }
+
+    </style>
+
+</head>
+
+
+<body>
+
+
+    <!-- Floating decorations -->
+
+    <div class="floating">❤️</div>
+    <div class="floating">🌸</div>
+    <div class="floating">✨</div>
+    <div class="floating">💖</div>
+    <div class="floating">🌺</div>
+
+
+    <!-- ================= NAVBAR ================= -->
+
+    <nav class="navbar">
+
+        <div class="logo">
+            🧿 Rakhi<span>Wishes</span>
+        </div>
+
+
+
+    </nav>
+
+
+    <!-- ================= HERO ================= -->
+
+    <section class="hero">
+
+
+        <div class="hero-content">
+
+            <div class="tag">
+                🪷 SPECIAL RAKHI DAY 🪷
+            </div>
+
+
+            <h1>
+
+                Happy
+
+                <span>
+                    Raksha Bandhan
+                </span>
+
+            </h1>
+
+
+            <p class="hero-description">
+
+                A brother is someone who annoys you,
+                fights with you and steals your food...
+
+                <br>
+
+                But when you need him,
+                he is always there! ❤️
+
+            </p>
+
+
+            <div class="funny-intro">
+
+                😂 Bhai ke bina life boring...
+                aur Bhai ke saath bhi! 😂
+
+            </div>
+
+
+            <br><br>
+
+
+            <button
+                id="celebrateBtn"
+                class="main-btn">
+
+                🎉 Celebrate Rakhi
+
+            </button>
+
+        </div>
+
+
+        <!-- ================= SISTER + BHAI ================= -->
+
+        <div class="animation-area">
+
+
+            <div class="circle circle1"></div>
+
+            <div class="circle circle2"></div>
+
+
+            <!-- Sister dialogue -->
+
+            <div class="speech speech-sister">
+
+                "Bhai, gift ready hai na? 😂"
+
+            </div>
+
+
+            <!-- Bhai dialogue -->
+
+            <div class="speech speech-bhai">
+
+                "Pehle Rakhi baandh! 😭"
+
+            </div>
+
+
+            <!-- Sister -->
+
+            <div class="sister">
+
+                <div class="sister-head"></div>
+
+                <div class="sister-body"></div>
+
+                <div class="dupatta"></div>
+
+                <div class="sister-hand">
+
+                    <div class="rakhi-thread"></div>
+
+                </div>
+
+            </div>
+
+
+            <!-- Bhai -->
+
+            <div class="bhai">
+
+                <div class="bhai-head"></div>
+
+                <div class="bhai-body"></div>
+
+                <div class="bhai-arm">
+
+                    <div class="wrist"></div>
+
+                </div>
+
+            </div>
+
+
+            <div class="floor"></div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= FUNNY LINES ================= -->
+
+    <section class="funny-section">
+
+
+        <div class="section-heading">
+
+            <small>
+                😂 BHAI KE LIYE SPECIAL
+            </small>
+
+            <h2>
+                Rakhi Ke Funny Rules
+            </h2>
+
+        </div>
+
+
+        <div class="funny-grid">
+
+
+            <div class="funny-card">
+
+                <div class="emoji">
+                    😂
+                </div>
+
+                <h3>
+                    Rule No. 1
+                </h3>
+
+                <p>
+                    Rakhi bandhwaoge toh gift
+                    dena compulsory hai.
+                    Negotiation allowed nahi hai! 😎
+                </p>
+
+            </div>
+
+
+            <div class="funny-card">
+
+                <div class="emoji">
+                    💰
+                </div>
+
+                <h3>
+                    Rule No. 2
+                </h3>
+
+                <p>
+                    Bhai ka wallet aaj se
+                    officially sister ki property hai! 😂
+                </p>
+
+            </div>
+
+
+            <div class="funny-card">
+
+                <div class="emoji">
+                    📱
+                </div>
+
+                <h3>
+                    Rule No. 3
+                </h3>
+
+                <p>
+                    "Bhai ek favour karna..."
+                    ka matlab hota hai:
+                    Bhai ka kaam khatam! 🤣
+                </p>
+
+            </div>
+
+
+            <div class="funny-card">
+
+                <div class="emoji">
+                    🎮
+                </div>
+
+                <h3>
+                    Rule No. 4
+                </h3>
+
+                <p>
+                    Gaming controller par
+                    sister ka first right! 😜
+                </p>
+
+            </div>
+
+
+            <div class="funny-card">
+
+                <div class="emoji">
+                    🍫
+                </div>
+
+                <h3>
+                    Rule No. 5
+                </h3>
+
+                <p>
+                    Chocolate ka last piece?
+                    Obviously Bhai ka nahi! 😂
+                </p>
+
+            </div>
+
+
+            <div class="funny-card">
+
+                <div class="emoji">
+                    ❤️
+                </div>
+
+                <h3>
+                    Final Rule
+                </h3>
+
+                <p>
+                    Ladayi unlimited,
+                    pyaar bhi unlimited! 🥰
+                </p>
+
+            </div>
+
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= FINAL WISH ================= -->
+
+    <section class="wish-section"
+             id="wishSection">
+
+
+        <div class="wish-box">
+
+
+            <div class="big-rakhi">
+                🧿
+            </div>
+
+
+            <h2>
+                Happy Raksha Bandhan ❤️
+            </h2>
+
+
+            <p>
+
+                Dear Bhai,
+
+                <br><br>
+
+                Tu sirf mera brother nahi,
+                mera best friend,
+                personal bodyguard,
+                emergency ATM,
+                aur lifetime headache bhi hai! 😂❤️
+
+                <br><br>
+
+                Thank you for always being there,
+                even when we fight over the smallest
+                things.
+
+                <br><br>
+
+                Love you forever, Bhai! ❤️
+
+            </p>
+
+
+            <div class="funny-message">
+
+                😂 <strong>IMPORTANT NOTICE:</strong>
+
+                <br><br>
+
+                Rakhi bandhne ke baad
+                <b>gift dena mandatory</b> hai.
+
+                <br>
+
+                No gift = Next year double fine! 💰🤣
+
+            </div>
+
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer>
+
+        <div class="footer-logo">
+            🧿 RakhiWishes
+        </div>
+
+        <p>
+            Bhai-Behen ka pyaar —
+            fights unlimited, love unlimited! ❤️
+        </p>
+
+        <p style="margin-top:15px; opacity:.7;">
+            © 2026 Rakhi Wishes
+        </p>
+
+    </footer>
+
+
+    <!-- ================= MUSIC ================= -->
+
+    <!--
+        Put your legally obtained
+        mahi-ve.mp3 file in the same
+        folder as this HTML file.
+    -->
+
+    <audio id="rakhiMusic" loop>
+
+        <source
+            src="mahi-ve.mp3"
+            type="audio/mpeg">
+
+    </audio>
+
+
+    <!-- ================= JAVASCRIPT ================= -->
+
+    <script>
+
+
+        $(document).ready(function () {
+
+
+            /* ==================================
+               CELEBRATE BUTTON
+            ================================== */
+
+            $("#celebrateBtn").click(function () {
+
+                $("html, body").animate({
+
+                    scrollTop:
+                        $("#wishSection").offset().top - 60
+
+                }, 1000);
+
+
+                createConfetti();
+
+            });
+
+
+            /* ==================================
+               FUNNY CARD EFFECT
+            ================================== */
+
+            $(".funny-card").hover(
+
+                function () {
+
+                    $(this)
+                        .find(".emoji")
+                        .animate({
+
+                            fontSize: "55px"
+
+                        }, 200);
+
+                },
+
+                function () {
+
+                    $(this)
+                        .find(".emoji")
+                        .animate({
+
+                            fontSize: "45px"
+
+                        }, 200);
+
+                }
+
+            );
+
+
+        });
+
+
+        /* ======================================
+           MUSIC
+        ====================================== */
+
+        let music =
+            document.getElementById("rakhiMusic");
+
+        let playing = false;
+
+
+        document
+            .getElementById("musicBtn")
+            .addEventListener("click", function () {
+
+
+                if (!playing) {
+
+                    music.play()
+                        .then(function () {
+
+                            document
+                                .getElementById("musicBtn")
+                                .innerHTML =
+                                "⏸️ Mahi Ve";
+
+                            playing = true;
+
+                        })
+                        .catch(function () {
+
+                            alert(
+                                "Please put mahi-ve.mp3 in the same folder as index.html."
+                            );
+
+                        });
+
+                }
+
+                else {
+
+                    music.pause();
+
+                    document
+                        .getElementById("musicBtn")
+                        .innerHTML =
+                        "🎵 Mahi Ve";
+
+                    playing = false;
+
+                }
+
+            });
+
+
+        /* ======================================
+           CONFETTI
+        ====================================== */
+
+        function createConfetti() {
+
+
+            let symbols = [
+
+                "❤️",
+                "💖",
+                "🌸",
+                "✨",
+                "🎀",
+                "🪷",
+                "💝",
+                "😂",
+                "🎉"
+
+            ];
+
+
+            for (let i = 0; i < 60; i++) {
+
+
+                let item =
+                    document.createElement("div");
+
+
+                item.innerHTML =
+                    symbols[
+                        Math.floor(
+                            Math.random()
+                            * symbols.length
+                        )
+                    ];
+
+
+                item.style.position =
+                    "fixed";
+
+
+                item.style.top =
+                    "-30px";
+
+
+                item.style.left =
+                    Math.random() * 100 + "vw";
+
+
+                item.style.fontSize =
+                    15 +
+                    Math.random() * 20 +
+                    "px";
+
+
+                item.style.zIndex =
+                    "9999";
+
+
+                document.body.appendChild(item);
+
+
+                let animation =
+                    item.animate(
+
+                        [
+
+                            {
+                                transform:
+                                    "translateY(0) rotate(0deg)",
+
+                                opacity: 1
+                            },
+
+                            {
+
+                                transform:
+                                    "translateY(110vh) rotate(720deg)",
+
+                                opacity: 0
+                            }
+
+                        ],
+
+                        {
+
+                            duration:
+                                2500 +
+                                Math.random() * 2500,
+
+                            easing:
+                                "ease-out"
+
+                        }
+
+                    );
+
+
+                animation.onfinish =
+                    function () {
+
+                        item.remove();
+
+                    };
+
+            }
+
+        }
+
+    </script>
+
+
+</body>
+
+</html>
